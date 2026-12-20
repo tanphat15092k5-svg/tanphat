@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hệ thống thanh toán</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:24px 14px;display:grid;place-items:center;
+font-family:Arial,Helvetica,sans-serif;color:#f8fafc;
+background:radial-gradient(circle at 15% 15%,#34246e 0,transparent 35%),
+radial-gradient(circle at 90% 85%,#59401d 0,transparent 30%),#080f25}
+.card{width:min(760px,100%);padding:28px 22px;border:1px solid #34415f;border-radius:24px;
+background:linear-gradient(145deg,#121b35,#0e152b);box-shadow:0 20px 70px #0008;text-align:center}
+h1{margin:0 0 18px;color:#ffd34d;font-size:clamp(23px,5vw,34px)}
+.processing{font-size:clamp(17px,3.8vw,23px);font-weight:800;margin:0 0 22px}
+.panel{background:#25314e;border-radius:17px;padding:18px 16px;text-align:left}
+.line{display:flex;justify-content:space-between;gap:15px;padding:9px 0;color:#d5deef;font-size:16px}
+.line strong{color:#fff;text-align:right}
+hr{border:0;border-top:1px solid #65718a;margin:14px 0}
+.fail{font-size:clamp(23px,5vw,31px);font-weight:900;text-align:center;color:#ffd34d}
+.reason{font-size:clamp(17px,3.8vw,22px);font-weight:900;line-height:1.5;margin:20px 0 12px}
+.note{font-size:17px;line-height:1.6;color:#d5deef;margin:0}
+.stamp{display:inline-block;margin-top:18px;padding:8px 13px;border:1px dashed #ffd34d;
+border-radius:999px;color:#ffd34d;font-weight:bold;font-size:13px}
+@media(max-width:420px){.card{padding:23px 15px}.panel{padding:13px}.line{font-size:14px}}
+</style>
+</head>
+<body>
+<main class="card">
+  <h1>🚨 HỆ THỐNG THANH TOÁN 🚨</h1>
+  <p class="processing">ĐANG XỬ LÝ GIAO DỊCH...</p>
+  <section class="panel">
+    <div class="line"><span>Tài khoản người chơi</span><strong>BẠN</strong></div>
+    <div class="line"><span>Số tiền nhận được</span><strong>0 VNĐ</strong></div>
+    <div class="line"><span>Phí giao dịch</span><strong>0 VNĐ</strong></div>
+    <hr>
+    <div class="fail">GIAO DỊCH THẤT BẠI 🤡</div>
+  </section>
+  <p class="reason">LÝ DO: BẠN ĐÃ QUÉT NHẦM MÃ QR CỦA SỰ NGHÈO ĐÓI!</p>
+  <p class="note">Cảm ơn bạn đã tham gia. Chúc bạn sớm giàu để có tiền thanh toán! 😂</p>
+  <div class="stamp">✔ GIAO DỊCH ĐƯỢC XỬ LÝ BẰNG NIỀM TIN</div>
+</main>
+</body>
+</html>
